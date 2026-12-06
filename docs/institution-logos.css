@@ -1,0 +1,32 @@
+.university-logos {
+  display: grid;
+  grid-template-columns: 1fr .75fr 1.16fr 1fr;
+  align-items: center;
+  gap: clamp(14px, 2.2vw, 30px);
+  width: min(100%, 900px);
+  margin: 0 auto 28px;
+}
+
+.university-logos a {
+  display: block;
+  min-width: 0;
+}
+
+.university-logos img {
+  display: block;
+  width: 100%;
+  height: clamp(55px, 6vw, 76px);
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .university-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 480px;
+    gap: 16px 22px;
+  }
+
+  .university-logos img {
+    height: clamp(46px, 10vw, 62px);
+  }
+}
